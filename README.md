@@ -1,8 +1,10 @@
 # Atlas Market Data
 
-Atlas Market Data ingests, normalizes, persists, and streams trades and quotes for the wider Atlas
-platform. Failure boundaries, delivery semantics, observability, tests, and operator workflows are
-first-class parts of the service.
+[![CI](https://github.com/0xItami/atlas-market-data/actions/workflows/ci.yml/badge.svg)](https://github.com/0xItami/atlas-market-data/actions/workflows/ci.yml)
+
+The market-data service of [Atlas](https://github.com/0xItami/atlas), an event-driven paper-trading platform. It ingests,
+normalizes, stores, and streams trades and quotes. The included feed is simulated; a real provider
+adapter is on the roadmap.
 
 > This repository supplies data infrastructure. It does not provide investment advice or route
 > live orders.
